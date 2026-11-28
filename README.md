@@ -1,6 +1,5 @@
 - 👋 Hi, I’m Sayan
-- 👀 I’m interested in Data Science including predictive modeling, anomaly detections and causal inference
-- 🌱 I’m currently learning Generative AI (not just hitting api endpoints)
+- 👀 I’m interested in Data Science including predictive modeling, anomaly detections, causal and a little bit of Bayeisan inferences
 - 💞️ I’m looking to collaborate on any data science based projects
 - 📫 How to reach me email: sayankiitcs@gmail.com
 
